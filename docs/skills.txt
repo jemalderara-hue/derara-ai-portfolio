@@ -1,0 +1,49 @@
+TECHNICAL SKILLS
+
+PROGRAMMING:
+- Python
+- JavaScript fundamentals
+
+AI ENGINEERING:
+- Large Language Models (LLMs)
+- Prompt Engineering
+- Agentic AI
+- AI Agent Development
+- Retrieval-Augmented Generation (RAG)
+- Knowledge Bases
+- Tool and API Integration
+
+BACKEND DEVELOPMENT:
+- FastAPI
+- REST APIs
+- PostgreSQL
+- SQLAlchemy
+- Authentication
+- JWT
+- Database Security
+
+CLOUD AND AI INFRASTRUCTURE:
+- AWS
+- Amazon Bedrock
+- Amazon Bedrock AgentCore
+- AgentCore Gateway
+- Agent Memory
+
+ENGINEERING:
+- Electromechanical Engineering
+- Automotive Electrical and Electronics
+- Hybrid Vehicle Systems
+- Arduino
+- Embedded Systems
+
+DEVELOPMENT TOOLS:
+- Visual Studio Code
+- Git
+- GitHub
+- Windows
+- Git Bash
+
+Note:
+Distinguish between technologies studied,
+technologies practiced, and technologies
+used independently in completed projects.

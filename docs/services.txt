@@ -1,0 +1,38 @@
+PROFESSIONAL SERVICES
+
+1. AI CHATBOT DEVELOPMENT
+
+Build AI-powered chatbots that answer
+questions and provide information using
+business knowledge bases.
+
+2. AI AGENT DEVELOPMENT
+
+Develop AI agents that interact with tools,
+APIs, and databases to automate tasks.
+
+3. RAG APPLICATION DEVELOPMENT
+
+Create document-based AI assistants
+that retrieve relevant information
+from company documents.
+
+4. PYTHON BACKEND DEVELOPMENT
+
+Develop REST APIs and backend applications
+using Python and FastAPI.
+
+5. BUSINESS WORKFLOW AUTOMATION
+
+Build intelligent automation systems
+that reduce repetitive business tasks.
+
+6. AI APPLICATION INTEGRATION
+
+Integrate LLMs, APIs, databases,
+and cloud-based AI services.
+
+Note:
+These are intended freelance service offerings.
+They should not be presented as evidence
+of previous paid client engagements.

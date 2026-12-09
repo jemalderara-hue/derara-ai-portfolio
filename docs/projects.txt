@@ -1,0 +1,67 @@
+PROJECT 1: NovaMart AI SaaS
+
+Status: Under Development
+
+Description:
+An AI-powered retail management SaaS platform
+designed to help businesses manage customers,
+stores, conversations, and knowledge documents.
+
+Technologies:
+- Python
+- FastAPI
+- PostgreSQL
+- SQLAlchemy
+- JWT Authentication
+- Argon2 Password Hashing
+- Row-Level Security
+
+PROJECT 2: AWS AGENTIC AI CUSTOMER SUPPORT
+
+Status: Udacity Project Completed
+
+Description:
+An AI customer-support system integrating
+AI agents, external tools, cloud services,
+knowledge retrieval, and memory.
+
+Technologies:
+- Amazon Bedrock
+- Amazon Bedrock AgentCore
+- AWS Lambda
+- AgentCore Gateway
+- Agent Memory
+- Python
+
+Achievement:
+Completed Udacity project evaluation
+with a score of 120/120 (100%).
+
+PROJECT 3: ARDUINO SEVEN-SEGMENT COUNTER
+
+Status: Simulation Project
+
+Description:
+A dual-digit seven-segment counter using
+Arduino Uno in Proteus.
+
+Features:
+- Counts from 00 to 99.
+- Push-button input.
+- Multiplexed display.
+- Reset after reaching 99.
+
+PROJECT 4: PERSONAL AI PORTFOLIO
+
+Status: Under Development
+
+Description:
+A personal engineering portfolio integrated
+with an AI assistant powered by Ollama.
+
+Planned technologies:
+- React
+- FastAPI
+- Ollama
+- RAG
+- PostgreSQL
