@@ -1,4 +1,4 @@
-
+import profilePhoto from "./assets/derara profile.jpeg";
 import './App.css'
 
 function App() {
@@ -8,7 +8,7 @@ function App() {
       {/* Navigation */}
       <header className="navbar">
         <a href="#home" className="logo">
-          DERARA  <span>AI.</span>
+          DERARA  <span></span>
         </a>
 
         <nav>
@@ -50,13 +50,43 @@ function App() {
             </div>
           </div>
 
-          <div className="hero-visual">
-            <div className="visual-card">
-              <span className="visual-icon">⚡</span>
-              <h2>AI + Robotics</h2>
-              <p>Connecting intelligence with real-world systems.</p>
-            </div>
-          </div>
+         
+<div className="hero-visual">
+  <div className="profile-card">
+    <img
+  src={profilePhoto}
+  alt="Derara Jemal"
+  className="profile-photo"
+/>
+
+    <p className="profile-labels">ENGINEERING PROFILE</p>
+
+    <h2>Derara Jemal</h2>
+
+    <p className="profile-role">
+      Aspiring AI & Robotics Engineer
+    </p>
+
+    <div className="profile-divider"></div>
+
+    <div className="focus-item">
+      <span>01</span>
+      <p>Artificial Intelligence & AI Agents</p>
+    </div>
+
+    <div className="focus-item">
+      <span>02</span>
+      <p>Robotics & Intelligent Automation</p>
+    </div>
+
+    <div className="focus-item">
+      <span>03</span>
+      <p>Intelligent Vehicles & Automotive Systems</p>
+    </div>
+
+  </div>
+</div>
+
         </section>
 
         {/* About section */}
@@ -106,53 +136,142 @@ function App() {
           </div>
         </section>
 
-        {/* Projects section */}
-        <section id="projects" className="content-section">
-          <p className="eyebrow">MY PRACTICAL WORK</p>
-          <h2>Featured Projects</h2>
+        
+{/* Projects section */}
+<section id="projects" className="content-section">
+  <p className="eyebrow">MY PRACTICAL WORK</p>
+  <h2>Featured Projects</h2>
+  <p className="section-description">
+    Projects that demonstrate my practical experience
+    in AI engineering, backend development, and embedded systems.
+  </p>
 
-          <div className="projects-grid">
-            <article className="project-card">
-              <span className="project-status">In Development</span>
-              <h3>NovaMart SaaS</h3>
-              <p>
-                An AI-powered retail management platform using
-                FastAPI, PostgreSQL, authentication, and AI agents.
-              </p>
-            </article>
+  <div className="projects-grid">
 
-            <article className="project-card">
-              <span className="project-status">Completed</span>
-              <h3>AWS AI Customer Support Agent</h3>
-              <p>
-                An Agentic AI project using Amazon Bedrock AgentCore,
-                tools, memory, and knowledge retrieval.
-              </p>
-            </article>
+    {/* Project 1: NovaMart */}
+    <article className="project-card">
+      <span className="project-status">In Development</span>
+      <h3>NovaMart AI SaaS</h3>
+      <p>
+        An AI-powered retail management platform designed
+        to help retailers manage business operations,
+        customer information, and intelligent support.
+      </p>
 
-            <article className="project-card">
-              <span className="project-status">Simulation Project</span>
-              <h3>Arduino Digital Counter</h3>
-              <p>
-                A dual-digit seven-segment counter built with
-                Arduino Uno and Proteus simulation.
-              </p>
-            </article>
-          </div>
-        </section>
+      <div className="project-tags">
+        <span>Python</span>
+        <span>FastAPI</span>
+        <span>PostgreSQL</span>
+        <span>SQLAlchemy</span>
+        <span>AI Agents</span>
+        <span>JWT</span>
+      </div>
+
+      <p className="project-note">
+        Currently building the backend and authentication system.
+      </p>
+    </article>
+
+    {/* Project 2: AWS AI Agent */}
+    <article className="project-card">
+      <span className="project-status">Completed</span>
+      <h3>AWS AI Customer Support Agent</h3>
+      <p>
+        An Agentic AI customer support system that uses
+        intelligent tools, memory, and knowledge retrieval
+        to assist customers with support requests.
+      </p>
+
+      <div className="project-tags">
+        <span>Python</span>
+        <span>Amazon Bedrock</span>
+        <span>AgentCore</span>
+        <span>AWS Lambda</span>
+        <span>RAG</span>
+        <span>AI Agents</span>
+      </div>
+
+      <p className="project-note">
+        Completed as a Udacity project. Evaluation score: 120/120.
+      </p>
+      <div className="project-actions">
+  <a
+    href="https://github.com/jemalderara-hue/ai-support-agent"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="project-link"
+  >
+    View Repository ↗
+  </a>
+
+  <a
+    href="https://github.com/jemalderara-hue/ai-support-agent/wiki"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="project-link"
+  >
+    Documentation ↗
+  </a>
+</div>
+    </article>
+
+    {/* Project 3: Arduino */}
+    <article className="project-card">
+      <span className="project-status">Simulation Project</span>
+      <h3>Arduino Digital Counter</h3>
+      <p>
+        A dual-digit seven-segment counter using Arduino Uno.
+        It counts from 00 to 99 when a push button is pressed,
+        with automatic reset after 99.
+      </p>
+
+      <div className="project-tags">
+        <span>Arduino Uno</span>
+        <span>Embedded C/C++</span>
+        <span>Proteus</span>
+        <span>Digital Electronics</span>
+      </div>
+
+      <p className="project-note">
+        Demonstrates digital logic, display multiplexing,
+        and button debouncing.
+      </p>
+    </article>
+
+  </div>
+</section>
 
         {/* Contact section */}
-        <section id="contact" className="content-section contact-section">
-          <p className="eyebrow">LET'S CONNECT</p>
-          <h2>Have an idea or project?</h2>
-          <p>
-            I'm interested in AI engineering, robotics,
-            intelligent automation, and technology projects.
-          </p>
-          <a href="mailto:derarajemal@gmail.com" className="primary-button">
-            Get in Touch
-          </a>
-        </section>
+       
+<section id="contact" className="content-section contact-section">
+  <p className="eyebrow">LET'S CONNECT</p>
+  <h2>Have an idea or project?</h2>
+  <p>
+    I'm interested in AI engineering, robotics,
+    intelligent automation, and technology projects.
+  </p>
+
+  <div className="social-links">
+    <a
+  href="https://github.com/jemalderara-hue/ai-support-agent/wiki"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="project-link"
+>
+  View Project Documentation ↗
+</a>
+
+    <a
+      href="https://www.linkedin.com/in/derara-jemal-439a24389/"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="social-button"
+    >
+      <span>LinkedIn</span>
+      <span>↗</span>
+    </a>
+  </div>
+</section>
       </main>
 
       {/* Footer */}
