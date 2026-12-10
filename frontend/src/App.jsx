@@ -276,7 +276,7 @@ function App() {
 
       {/* Footer */}
       <footer>
-        <p>© {new Date().getFullYear()} Derara Jemal. Built with React.</p>
+        <p>© 2026 Derara Jemal. Built with React.</p>
       </footer>
 
     </div>
