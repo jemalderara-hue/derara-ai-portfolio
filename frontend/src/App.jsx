@@ -1,14 +1,16 @@
 import profilePhoto from "./assets/derara profile.jpeg";
 import './App.css'
+import Chatbot from "./components/Chatbot";
 
 function App() {
   return (
     <div className="portfolio">
+      <Chatbot />
 
       {/* Navigation */}
       <header className="navbar">
         <a href="#home" className="logo">
-          DERARA  <span></span>
+            <span>DERARA</span>
         </a>
 
         <nav>
@@ -275,9 +277,12 @@ function App() {
       </main>
 
       {/* Footer */}
-      <footer>
+            <footer>
         <p>© 2026 Derara Jemal. Built with React.</p>
       </footer>
+
+      {/* AI Chatbot */}
+      <Chatbot />
 
     </div>
   )

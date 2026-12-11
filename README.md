@@ -1,7 +1,7 @@
 # Derara AI Portfolio
 
 A professional AI-powered personal portfolio
-integrated with a local AI agent using Ollama.
+integrated with a cloud-powered AI assistant using Groq API.
 
 ## Main Features
 
@@ -24,7 +24,7 @@ integrated with a local AI agent using Ollama.
 - FastAPI
 
 ### AI Engineering
-- Ollama
+- Groq API
 - Large Language Models
 - RAG
 - AI Agents

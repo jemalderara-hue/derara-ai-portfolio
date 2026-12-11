@@ -56,12 +56,11 @@ PROJECT 4: PERSONAL AI PORTFOLIO
 Status: Under Development
 
 Description:
-A personal engineering portfolio integrated
-with an AI assistant powered by Ollama.
+A personal engineering portfolio integrated with a
+cloud-powered AI assistant using Groq API. The assistant
+retrieves relevant information from portfolio knowledge
+documents and generates grounded responses.
 
-Planned technologies:
-- React
-- FastAPI
-- Ollama
-- RAG
-- PostgreSQL
+Technologies:
+React, FastAPI, Python, Groq API, HTTPX, RAG,
+Knowledge Retrieval.
