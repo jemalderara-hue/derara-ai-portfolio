@@ -14,10 +14,11 @@ app = FastAPI(
 )
 
 
-# Allow the React frontend to communicate with this backend
+# Allow local development and deployed React frontend
 allowed_origins = [
     "http://localhost:5173",
     "http://127.0.0.1:5173",
+    "https://derara-ai-portfolio.vercel.app",
 ]
 
 
