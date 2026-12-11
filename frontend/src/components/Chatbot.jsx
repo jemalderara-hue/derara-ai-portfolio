@@ -2,6 +2,8 @@
 import { useState } from "react";
 import "./Chatbot.css";
 
+const API_BASE_URL =
+  import.meta.env.VITE_API_BASE_URL || "http://127.0.0.1:8000";
 function Chatbot() {
   const [isOpen, setIsOpen] = useState(false);
 
@@ -35,7 +37,7 @@ function Chatbot() {
     try {
       // Connect to the Groq-powered streaming endpoint.
       const response = await fetch(
-        "http://127.0.0.1:8000/chat/stream",
+        `${API_BASE_URL}/chat/stream`,
         {
           method: "POST",
           headers: {
