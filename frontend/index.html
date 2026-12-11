@@ -45,6 +45,53 @@
       name="twitter:description"
       content="Explore AI engineering, Agentic AI, robotics, and intelligent automation projects."
     />
+
+    <!-- Structured Data: Person and Portfolio Website -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://derara-ai-portfolio.vercel.app/#person",
+          "name": "Derara Jemal",
+          "url": "https://derara-ai-portfolio.vercel.app/",
+          "image": "https://derara-ai-portfolio.vercel.app/derara-profile.jpeg",
+          "jobTitle": "Aspiring AI and Robotics Engineer",
+          "description": "Electromechanical Engineering student developing skills in AI engineering, Agentic AI, robotics, intelligent automation, and automotive systems.",
+          "sameAs": [
+            "https://github.com/jemalderara-hue",
+            "https://www.linkedin.com/in/derara-jemal-439a24389/"
+          ],
+          "knowsAbout": [
+            "Artificial Intelligence",
+            "AI Agents",
+            "Agentic AI",
+            "Machine Learning",
+            "Robotics",
+            "Intelligent Automation",
+            "Electromechanical Engineering",
+            "Automotive Electronics",
+            "Embedded Systems",
+            "Amazon Bedrock",
+            "Python",
+            "FastAPI"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://derara-ai-portfolio.vercel.app/#website",
+          "url": "https://derara-ai-portfolio.vercel.app/",
+          "name": "Derara AI Portfolio",
+          "description": "Personal portfolio of Derara Jemal, showcasing AI engineering projects, robotics interests, and technical skills.",
+          "author": {
+            "@id": "https://derara-ai-portfolio.vercel.app/#person"
+          }
+        }
+      ]
+    }
+    </script>
+
   </head>
 
   <body>
