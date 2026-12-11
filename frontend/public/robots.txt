@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://derara-ai-portfolio.vercel.app/sitemap.xml
